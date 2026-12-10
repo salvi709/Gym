@@ -1,0 +1,6 @@
+{
+  "name": "IRONFORGE — Strength & Conditioning Gym",
+  "description": "Premium 24/7 strength training, conditioning classes, and personal coaching built for measurable progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
